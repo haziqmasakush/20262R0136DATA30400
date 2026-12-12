@@ -1,0 +1,19 @@
+{
+  "python": "3.10.20 | packaged by conda-forge | (main, Jun 11 2026, 03:31:56) [GCC 14.3.0]",
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "numpy": "2.2.6",
+    "scipy": "1.15.2",
+    "bm25s": "0.3.17",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.20.2",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "2.7.0",
+    "safetensors": "0.8.0",
+    "tqdm": "4.70.0"
+  },
+  "cuda": "12.8",
+  "gpu": "NVIDIA L4",
+  "model": "intfloat/e5-small-unsupervised",
+  "model_revision": "b1dcdb2d95955c553aa81e4fd759c2cd77d5c0d4"
+}
