@@ -1,0 +1,7 @@
+{
+  "method": "E5 fine-tuned with ranking loss",
+  "checkpoint": "/home/ec2-user/SageMaker/final_project/checkpoints/e5_rank_epoch1",
+  "epochs": 1,
+  "validation_instances": 4000,
+  "validation_recall_at_10": 0.17575
+}

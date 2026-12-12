@@ -1,0 +1,65 @@
+[
+  {
+    "rrf_k": 60,
+    "bm25_weight": 0.5,
+    "dense_weight": 0.5,
+    "candidates_per_method": 100,
+    "validation_recall_at_10": 0.3975
+  },
+  {
+    "rrf_k": 20,
+    "bm25_weight": 0.75,
+    "dense_weight": 0.25,
+    "candidates_per_method": 100,
+    "validation_recall_at_10": 0.37075
+  },
+  {
+    "rrf_k": 20,
+    "bm25_weight": 0.5,
+    "dense_weight": 0.5,
+    "candidates_per_method": 100,
+    "validation_recall_at_10": 0.408
+  },
+  {
+    "rrf_k": 20,
+    "bm25_weight": 0.25,
+    "dense_weight": 0.75,
+    "candidates_per_method": 100,
+    "validation_recall_at_10": 0.36
+  },
+  {
+    "rrf_k": 60,
+    "bm25_weight": 0.75,
+    "dense_weight": 0.25,
+    "candidates_per_method": 100,
+    "validation_recall_at_10": 0.38175
+  },
+  {
+    "rrf_k": 60,
+    "bm25_weight": 0.25,
+    "dense_weight": 0.75,
+    "candidates_per_method": 100,
+    "validation_recall_at_10": 0.3745
+  },
+  {
+    "rrf_k": 100,
+    "bm25_weight": 0.75,
+    "dense_weight": 0.25,
+    "candidates_per_method": 100,
+    "validation_recall_at_10": 0.387
+  },
+  {
+    "rrf_k": 100,
+    "bm25_weight": 0.5,
+    "dense_weight": 0.5,
+    "candidates_per_method": 100,
+    "validation_recall_at_10": 0.39575
+  },
+  {
+    "rrf_k": 100,
+    "bm25_weight": 0.25,
+    "dense_weight": 0.75,
+    "candidates_per_method": 100,
+    "validation_recall_at_10": 0.37925
+  }
+]

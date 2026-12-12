@@ -1,0 +1,11 @@
+{
+  "method": "BM25 + dense reciprocal rank fusion",
+  "rrf_k": 60,
+  "candidates_per_method": 100,
+  "weights": [
+    1.0,
+    1.0
+  ],
+  "validation_recall_at_10": 0.3975,
+  "kaggle_recall_at_10": 0.42108
+}

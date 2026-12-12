@@ -1,0 +1,12 @@
+{
+  "method": "BM25",
+  "bm25s_version": "0.3.17",
+  "k1": 1.5,
+  "b": 0.75,
+  "variant": "lucene",
+  "stopwords": "en",
+  "split_seed": 42,
+  "validation_instances": 4000,
+  "validation_recall_at_10": 0.344,
+  "kaggle_recall_at_10": 0.36267
+}

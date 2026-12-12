@@ -1,0 +1,8 @@
+{
+  "rrf_k": 20,
+  "bm25_weight": 0.5,
+  "dense_weight": 0.5,
+  "candidates_per_method": 100,
+  "validation_recall_at_10": 0.408,
+  "kaggle_recall_at_10": 0.42894
+}

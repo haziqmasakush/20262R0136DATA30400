@@ -1,0 +1,10 @@
+{
+  "method": "Fine-tuned E5 reranker",
+  "candidate_sources": [
+    "BM25 top 100",
+    "original E5 top 100"
+  ],
+  "validation_recall_at_10": 0.331,
+  "candidate_recall": 0.79825,
+  "kaggle_recall_at_10": 0.35381
+}
