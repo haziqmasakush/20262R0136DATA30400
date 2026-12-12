@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data, generated files, and credentials
+data/
+checkpoints/
+outputs/
+hf/
+.ssh/
+.env
+*.pem
+*.npy
+*.npz
+*.csv
+*.pt
+*.pth
+*.safetensors
+.ipynb_checkpoints/
