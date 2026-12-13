@@ -1,0 +1,31 @@
+{
+  "model": "intfloat/e5-small-unsupervised",
+  "model_revision": "b1dcdb2d95955c553aa81e4fd759c2cd77d5c0d4",
+  "seed": 42,
+  "rrf_k": 20,
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "candidates_per_method": 100,
+  "device": "cuda",
+  "output_sha256": "6ee7a0e4102832ceb813be8e74c7088b86fedbf64a147852f7ee10c26942a942",
+  "inputs_sha256": {
+    "catalog.json": "8862de3da0ad211eae04beff4dfeecabbc4ba68a346e014b63670bb9362f440d",
+    "test_queries.json": "3f175c4a9517df20b15547b04f5ac556ccee56c51862d0ebc0705477429d87a8"
+  },
+  "packages": {
+    "torch": "2.10.0+cu128",
+    "numpy": "2.2.6",
+    "scipy": "1.15.2",
+    "bm25s": "0.3.17",
+    "sentence-transformers": "6.3.0",
+    "transformers": "5.20.2",
+    "tokenizers": "0.23.3",
+    "huggingface-hub": "2.7.0",
+    "safetensors": "0.8.0",
+    "tqdm": "4.70.0"
+  },
+  "reference_sha256": "6ee7a0e4102832ceb813be8e74c7088b86fedbf64a147852f7ee10c26942a942",
+  "different_rows": 0
+}
